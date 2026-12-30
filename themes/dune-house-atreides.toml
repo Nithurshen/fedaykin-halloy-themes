@@ -1,0 +1,76 @@
+# Dune House Atreides for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#11161c"
+border = "#3f4d5c"
+horizontal_rule = "#1f2730"
+scrollbar = "#222b34"
+unread_indicator = "#3b82f6"
+highlight_indicator = "#f59e0b"
+
+[text]
+primary = "#e4edf7"
+secondary = "#c5d3e0"
+tertiary = "#10b981"
+success = "#10b981"
+error = "#ef4444"
+warning = "#f59e0b"
+info = "#3b82f6"
+debug = "#a78bfa"
+trace = "#8b9cae"
+
+[buffer]
+background = "#11161c"
+background_text_input = "#202931"
+background_title_bar = "#11161c"
+border = "#1f2730"
+border_selected = "#213f6e"
+focus_border = "#3b82f6"
+focus_background = "#202931"
+timestamp = "#5a6b7e"
+action = "#4a9fa5"
+topic = "#8b9cae"
+highlight = "#594117"
+code = "#10b981"
+nickname = "#3b82f6"
+nickname_offline = "#5a6b7e"
+url = "#3b82f6"
+selection = "#303d49"
+
+[buffer.server_messages]
+default = "#8b9cae"
+join = "#10b981"
+part = "#ef4444"
+quit = "#ef4444"
+
+[buttons.primary]
+background = "#11161c"
+background_hover = "#28333d"
+background_selected = "#202931"
+background_selected_hover = "#394755"
+
+[buttons.secondary]
+background = "#202931"
+background_hover = "#394755"
+background_selected = "#303d49"
+background_selected_hover = "#3f4d5c"
+
+[formatting]
+white = "#e4edf7"
+black = "#11161c"
+blue = "#3b82f6"
+green = "#10b981"
+red = "#ef4444"
+brown = "#94a3b8"
+magenta = "#a78bfa"
+orange = "#f59e0b"
+yellow = "#f59e0b"
+lightgreen = "#4a9fa5"
+cyan = "#06b6d4"
+lightcyan = "#10b981"
+lightblue = "#3b82f6"
+pink = "#94a3b8"
+grey = "#5a6b7e"
+lightgrey = "#c5d3e0"

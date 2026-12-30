@@ -1,0 +1,76 @@
+# Dune Sandworm for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#1a1611"
+border = "#5a4a36"
+horizontal_rule = "#2e261d"
+scrollbar = "#322a1f"
+unread_indicator = "#5ca7e8"
+highlight_indicator = "#e8a85c"
+
+[text]
+primary = "#e8dcc4"
+secondary = "#d4c4a8"
+tertiary = "#a68860"
+success = "#8ca674"
+error = "#d67c5c"
+warning = "#e8a85c"
+info = "#6cb4ee"
+debug = "#c88a6a"
+trace = "#9e8b6f"
+
+[buffer]
+background = "#1a1611"
+background_text_input = "#2a251c"
+background_title_bar = "#1a1611"
+border = "#2e261d"
+border_selected = "#334d62"
+focus_border = "#5ca7e8"
+focus_background = "#2a251c"
+timestamp = "#7a6548"
+action = "#d4a574"
+topic = "#9e8b6f"
+highlight = "#5b4429"
+code = "#a68860"
+nickname = "#5ca7e8"
+nickname_offline = "#7a6548"
+url = "#5ca7e8"
+selection = "#3e3528"
+
+[buffer.server_messages]
+default = "#9e8b6f"
+join = "#8ca674"
+part = "#d67c5c"
+quit = "#d67c5c"
+
+[buttons.primary]
+background = "#1a1611"
+background_hover = "#342d22"
+background_selected = "#2a251c"
+background_selected_hover = "#483d2e"
+
+[buttons.secondary]
+background = "#2a251c"
+background_hover = "#483d2e"
+background_selected = "#3e3528"
+background_selected_hover = "#5a4a36"
+
+[formatting]
+white = "#e8dcc4"
+black = "#1a1611"
+blue = "#6cb4ee"
+green = "#8ca674"
+red = "#d67c5c"
+brown = "#8b6239"
+magenta = "#c88a6a"
+orange = "#e8a85c"
+yellow = "#e8a85c"
+lightgreen = "#d4a574"
+cyan = "#7ac0d8"
+lightcyan = "#a68860"
+lightblue = "#5ca7e8"
+pink = "#8b6239"
+grey = "#7a6548"
+lightgrey = "#d4c4a8"

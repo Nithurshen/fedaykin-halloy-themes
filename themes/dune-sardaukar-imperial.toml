@@ -1,0 +1,76 @@
+# Dune Sardaukar Imperial for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0c0c0e"
+border = "#4a4a58"
+horizontal_rule = "#1f1f25"
+scrollbar = "#23232a"
+unread_indicator = "#9d6fcc"
+highlight_indicator = "#ffaa40"
+
+[text]
+primary = "#e8e8f0"
+secondary = "#c8c8d8"
+tertiary = "#c0c0c0"
+success = "#6b9e6b"
+error = "#ff3838"
+warning = "#ffaa40"
+info = "#8b72c7"
+debug = "#ff79c6"
+trace = "#9090a8"
+
+[buffer]
+background = "#0c0c0e"
+background_text_input = "#1c1c22"
+background_title_bar = "#0c0c0e"
+border = "#1f1f25"
+border_selected = "#433156"
+focus_border = "#9d6fcc"
+focus_background = "#1c1c22"
+timestamp = "#6a6a7c"
+action = "#9d6fcc"
+topic = "#9090a8"
+highlight = "#583e1e"
+code = "#c0c0c0"
+nickname = "#8b72c7"
+nickname_offline = "#6a6a7c"
+url = "#9d6fcc"
+selection = "#30303a"
+
+[buffer.server_messages]
+default = "#9090a8"
+join = "#6b9e6b"
+part = "#ff3838"
+quit = "#ff3838"
+
+[buttons.primary]
+background = "#0c0c0e"
+background_hover = "#26262e"
+background_selected = "#1c1c22"
+background_selected_hover = "#3a3a46"
+
+[buttons.secondary]
+background = "#1c1c22"
+background_hover = "#3a3a46"
+background_selected = "#30303a"
+background_selected_hover = "#4a4a58"
+
+[formatting]
+white = "#e8e8f0"
+black = "#0c0c0e"
+blue = "#8b72c7"
+green = "#6b9e6b"
+red = "#ff3838"
+brown = "#7c6ca4"
+magenta = "#ff79c6"
+orange = "#ffaa40"
+yellow = "#ffaa40"
+lightgreen = "#9d6fcc"
+cyan = "#68d4ff"
+lightcyan = "#c0c0c0"
+lightblue = "#8b72c7"
+pink = "#7c6ca4"
+grey = "#6a6a7c"
+lightgrey = "#c8c8d8"

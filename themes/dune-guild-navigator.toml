@@ -1,0 +1,76 @@
+# Dune Guild Navigator for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#050308"
+border = "#3f3848"
+horizontal_rule = "#17141c"
+scrollbar = "#1b1720"
+unread_indicator = "#4ca8ff"
+highlight_indicator = "#ffa94d"
+
+[text]
+primary = "#f0e8ff"
+secondary = "#d8cce8"
+tertiary = "#ff9d5c"
+success = "#69db7c"
+error = "#ff6b6b"
+warning = "#ffa94d"
+info = "#5ca7ff"
+debug = "#c678dd"
+trace = "#9888b0"
+
+[buffer]
+background = "#050308"
+background_text_input = "#15121c"
+background_title_bar = "#050308"
+border = "#17141c"
+border_selected = "#204165"
+focus_border = "#4ca8ff"
+focus_background = "#15121c"
+timestamp = "#5e5468"
+action = "#ff8c42"
+topic = "#9888b0"
+highlight = "#53371e"
+code = "#ff9d5c"
+nickname = "#4ca8ff"
+nickname_offline = "#5e5468"
+url = "#4ca8ff"
+selection = "#272230"
+
+[buffer.server_messages]
+default = "#9888b0"
+join = "#69db7c"
+part = "#ff6b6b"
+quit = "#ff6b6b"
+
+[buttons.primary]
+background = "#050308"
+background_hover = "#1e1a26"
+background_selected = "#15121c"
+background_selected_hover = "#302a3a"
+
+[buttons.secondary]
+background = "#15121c"
+background_hover = "#302a3a"
+background_selected = "#272230"
+background_selected_hover = "#3f3848"
+
+[formatting]
+white = "#f0e8ff"
+black = "#050308"
+blue = "#5ca7ff"
+green = "#69db7c"
+red = "#ff6b6b"
+brown = "#7c6ca4"
+magenta = "#c678dd"
+orange = "#ffa94d"
+yellow = "#ffa94d"
+lightgreen = "#ff8c42"
+cyan = "#56b6c2"
+lightcyan = "#ff9d5c"
+lightblue = "#4ca8ff"
+pink = "#7c6ca4"
+grey = "#5e5468"
+lightgrey = "#d8cce8"

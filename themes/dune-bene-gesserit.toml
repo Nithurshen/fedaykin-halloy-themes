@@ -1,0 +1,76 @@
+# Dune Bene Gesserit for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#08090d"
+border = "#404854"
+horizontal_rule = "#1a1d23"
+scrollbar = "#1d2128"
+unread_indicator = "#2c5f8d"
+highlight_indicator = "#c9934e"
+
+[text]
+primary = "#e0e4e8"
+secondary = "#c0c8d0"
+tertiary = "#7a8c6e"
+success = "#6b8c5f"
+error = "#a65353"
+warning = "#c9934e"
+info = "#4a7c9e"
+debug = "#8c6bae"
+trace = "#8890a0"
+
+[buffer]
+background = "#08090d"
+background_text_input = "#181c24"
+background_title_bar = "#08090d"
+border = "#1a1d23"
+border_selected = "#16293d"
+focus_border = "#2c5f8d"
+focus_background = "#181c24"
+timestamp = "#606878"
+action = "#4a7c9e"
+topic = "#8890a0"
+highlight = "#453421"
+code = "#7a8c6e"
+nickname = "#2c5f8d"
+nickname_offline = "#606878"
+url = "#2c5f8d"
+selection = "#282e38"
+
+[buffer.server_messages]
+default = "#8890a0"
+join = "#6b8c5f"
+part = "#a65353"
+quit = "#a65353"
+
+[buttons.primary]
+background = "#08090d"
+background_hover = "#20252e"
+background_selected = "#181c24"
+background_selected_hover = "#303742"
+
+[buttons.secondary]
+background = "#181c24"
+background_hover = "#303742"
+background_selected = "#282e38"
+background_selected_hover = "#404854"
+
+[formatting]
+white = "#e0e4e8"
+black = "#08090d"
+blue = "#4a7c9e"
+green = "#6b8c5f"
+red = "#a65353"
+brown = "#4e5d7a"
+magenta = "#8c6bae"
+orange = "#c9934e"
+yellow = "#c9934e"
+lightgreen = "#4a7c9e"
+cyan = "#5ca8ce"
+lightcyan = "#7a8c6e"
+lightblue = "#2c5f8d"
+pink = "#4e5d7a"
+grey = "#606878"
+lightgrey = "#c0c8d0"

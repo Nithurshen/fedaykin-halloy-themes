@@ -1,0 +1,76 @@
+# Dune Muad'Dib for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0f0e0c"
+border = "#4e4a40"
+horizontal_rule = "#23211c"
+scrollbar = "#272520"
+unread_indicator = "#4a9eff"
+highlight_indicator = "#e8a85c"
+
+[text]
+primary = "#e8e2d0"
+secondary = "#d0c8b0"
+tertiary = "#c89c5c"
+success = "#7ca668"
+error = "#d67e60"
+warning = "#e8a85c"
+info = "#5ca8e8"
+debug = "#b088d0"
+trace = "#988e78"
+
+[buffer]
+background = "#0f0e0c"
+background_text_input = "#211f1b"
+background_title_bar = "#0f0e0c"
+border = "#23211c"
+border_selected = "#254467"
+focus_border = "#4a9eff"
+focus_background = "#211f1b"
+timestamp = "#6e6858"
+action = "#88b068"
+topic = "#988e78"
+highlight = "#533e25"
+code = "#c89c5c"
+nickname = "#4a9eff"
+nickname_offline = "#6e6858"
+url = "#4a9eff"
+selection = "#34312a"
+
+[buffer.server_messages]
+default = "#988e78"
+join = "#7ca668"
+part = "#d67e60"
+quit = "#d67e60"
+
+[buttons.primary]
+background = "#0f0e0c"
+background_hover = "#2a2822"
+background_selected = "#211f1b"
+background_selected_hover = "#3e3a32"
+
+[buttons.secondary]
+background = "#211f1b"
+background_hover = "#3e3a32"
+background_selected = "#34312a"
+background_selected_hover = "#4e4a40"
+
+[formatting]
+white = "#e8e2d0"
+black = "#0f0e0c"
+blue = "#5ca8e8"
+green = "#7ca668"
+red = "#d67e60"
+brown = "#a08458"
+magenta = "#b088d0"
+orange = "#e8a85c"
+yellow = "#e8a85c"
+lightgreen = "#88b068"
+cyan = "#6cbce8"
+lightcyan = "#c89c5c"
+lightblue = "#4a9eff"
+pink = "#a08458"
+grey = "#6e6858"
+lightgrey = "#d0c8b0"

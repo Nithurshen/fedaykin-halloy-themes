@@ -1,0 +1,76 @@
+# Dune Ix Technology for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0a0c0f"
+border = "#4a5361"
+horizontal_rule = "#1e2229"
+scrollbar = "#22272e"
+unread_indicator = "#6272a4"
+highlight_indicator = "#f1b644"
+
+[text]
+primary = "#e8ecf0"
+secondary = "#c8d0da"
+tertiary = "#66d9ef"
+success = "#50fa7b"
+error = "#ff5555"
+warning = "#f1b644"
+info = "#6272a4"
+debug = "#ff79c6"
+trace = "#9099a8"
+
+[buffer]
+background = "#0a0c0f"
+background_text_input = "#1a1e22"
+background_title_bar = "#0a0c0f"
+border = "#1e2229"
+border_selected = "#2b3247"
+focus_border = "#6272a4"
+focus_background = "#1a1e22"
+timestamp = "#6b7585"
+action = "#50fa7b"
+topic = "#9099a8"
+highlight = "#524120"
+code = "#66d9ef"
+nickname = "#6272a4"
+nickname_offline = "#6b7585"
+url = "#6272a4"
+selection = "#2e343c"
+
+[buffer.server_messages]
+default = "#9099a8"
+join = "#50fa7b"
+part = "#ff5555"
+quit = "#ff5555"
+
+[buttons.primary]
+background = "#0a0c0f"
+background_hover = "#242930"
+background_selected = "#1a1e22"
+background_selected_hover = "#383f48"
+
+[buttons.secondary]
+background = "#1a1e22"
+background_hover = "#383f48"
+background_selected = "#2e343c"
+background_selected_hover = "#4a5361"
+
+[formatting]
+white = "#e8ecf0"
+black = "#0a0c0f"
+blue = "#6272a4"
+green = "#50fa7b"
+red = "#ff5555"
+brown = "#8897b4"
+magenta = "#ff79c6"
+orange = "#f1b644"
+yellow = "#f1b644"
+lightgreen = "#50fa7b"
+cyan = "#8be9fd"
+lightcyan = "#66d9ef"
+lightblue = "#6272a4"
+pink = "#8897b4"
+grey = "#6b7585"
+lightgrey = "#c8d0da"

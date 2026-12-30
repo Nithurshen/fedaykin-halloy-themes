@@ -1,0 +1,76 @@
+# Dune Spice Vision for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#140f0a"
+border = "#524438"
+horizontal_rule = "#272018"
+scrollbar = "#2b231b"
+unread_indicator = "#00bfff"
+highlight_indicator = "#ffa502"
+
+[text]
+primary = "#ffedc6"
+secondary = "#e6d4a8"
+tertiary = "#ffb347"
+success = "#26de81"
+error = "#ff4757"
+warning = "#ffa502"
+info = "#00bfff"
+debug = "#c56cf0"
+trace = "#a08968"
+
+[buffer]
+background = "#140f0a"
+background_text_input = "#241d18"
+background_title_bar = "#140f0a"
+border = "#272018"
+border_selected = "#0c5166"
+focus_border = "#00bfff"
+focus_background = "#241d18"
+timestamp = "#6e5a48"
+action = "#ff9500"
+topic = "#a08968"
+highlight = "#5e3e07"
+code = "#ffb347"
+nickname = "#00bfff"
+nickname_offline = "#6e5a48"
+url = "#00bfff"
+selection = "#382d26"
+
+[buffer.server_messages]
+default = "#a08968"
+join = "#26de81"
+part = "#ff4757"
+quit = "#ff4757"
+
+[buttons.primary]
+background = "#140f0a"
+background_hover = "#2e251f"
+background_selected = "#241d18"
+background_selected_hover = "#42362d"
+
+[buttons.secondary]
+background = "#241d18"
+background_hover = "#42362d"
+background_selected = "#382d26"
+background_selected_hover = "#524438"
+
+[formatting]
+white = "#ffedc6"
+black = "#140f0a"
+blue = "#00bfff"
+green = "#26de81"
+red = "#ff4757"
+brown = "#9b59b6"
+magenta = "#c56cf0"
+orange = "#ffa502"
+yellow = "#ffa502"
+lightgreen = "#ff9500"
+cyan = "#18dcff"
+lightcyan = "#ffb347"
+lightblue = "#00bfff"
+pink = "#9b59b6"
+grey = "#6e5a48"
+lightgrey = "#e6d4a8"

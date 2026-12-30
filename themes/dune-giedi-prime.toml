@@ -1,0 +1,76 @@
+# Dune Giedi Prime for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0a0a0a"
+border = "#2a2a2a"
+horizontal_rule = "#141414"
+scrollbar = "#1d1d1d"
+unread_indicator = "#969696"
+highlight_indicator = "#9e8a6a"
+
+[text]
+primary = "#d4d4d4"
+secondary = "#bebebe"
+tertiary = "#c0dcc0"
+success = "#6a8e6a"
+error = "#9e6a6a"
+warning = "#9e8a6a"
+info = "#6a7e9e"
+debug = "#a5a5a5"
+trace = "#8c8c8c"
+
+[buffer]
+background = "#0a0a0a"
+background_text_input = "#1a1a1a"
+background_title_bar = "#0a0a0a"
+border = "#141414"
+border_selected = "#1d1d1d"
+focus_border = "#969696"
+focus_background = "#1a1a1a"
+timestamp = "#7c7c7c"
+action = "#b6d8e6"
+topic = "#8c8c8c"
+highlight = "#2a271c"
+code = "#c0dcc0"
+nickname = "#a2bee8"
+nickname_offline = "#7c7c7c"
+url = "#969696"
+selection = "#303030"
+
+[buffer.server_messages]
+default = "#8c8c8c"
+join = "#6a8e6a"
+part = "#9e6a6a"
+quit = "#9e6a6a"
+
+[buttons.primary]
+background = "#0a0a0a"
+background_hover = "#252525"
+background_selected = "#1a1a1a"
+background_selected_hover = "#3d3d3d"
+
+[buttons.secondary]
+background = "#1a1a1a"
+background_hover = "#3d3d3d"
+background_selected = "#303030"
+background_selected_hover = "#2a2a2a"
+
+[formatting]
+white = "#d4d4d4"
+black = "#0a0a0a"
+blue = "#6a7e9e"
+green = "#6a8e6a"
+red = "#9e6a6a"
+brown = "#edcbb8"
+magenta = "#a5a5a5"
+orange = "#9e8a6a"
+yellow = "#9e8a6a"
+lightgreen = "#b6d8e6"
+cyan = "#adadad"
+lightcyan = "#c0dcc0"
+lightblue = "#a2bee8"
+pink = "#edcbb8"
+grey = "#7c7c7c"
+lightgrey = "#bebebe"

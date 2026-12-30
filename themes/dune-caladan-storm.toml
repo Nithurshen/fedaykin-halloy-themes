@@ -1,0 +1,76 @@
+# Dune Caladan Storm for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0d1117"
+border = "#484f5b"
+horizontal_rule = "#20242c"
+scrollbar = "#232831"
+unread_indicator = "#58a6ff"
+highlight_indicator = "#ffa657"
+
+[text]
+primary = "#e6edf3"
+secondary = "#c9d1d9"
+tertiary = "#58a6ff"
+success = "#7ee787"
+error = "#ff7b72"
+warning = "#ffa657"
+info = "#79c0ff"
+debug = "#bb9af7"
+trace = "#8b949e"
+
+[buffer]
+background = "#0d1117"
+background_text_input = "#1e252e"
+background_title_bar = "#0d1117"
+border = "#20242c"
+border_selected = "#29496e"
+focus_border = "#58a6ff"
+focus_background = "#1e252e"
+timestamp = "#6e7681"
+action = "#7ee787"
+topic = "#8b949e"
+highlight = "#59402b"
+code = "#58a6ff"
+nickname = "#a5d6ff"
+nickname_offline = "#6e7681"
+url = "#58a6ff"
+selection = "#303843"
+
+[buffer.server_messages]
+default = "#8b949e"
+join = "#7ee787"
+part = "#ff7b72"
+quit = "#ff7b72"
+
+[buttons.primary]
+background = "#0d1117"
+background_hover = "#272e38"
+background_selected = "#1e252e"
+background_selected_hover = "#3a424e"
+
+[buttons.secondary]
+background = "#1e252e"
+background_hover = "#3a424e"
+background_selected = "#303843"
+background_selected_hover = "#484f5b"
+
+[formatting]
+white = "#e6edf3"
+black = "#0d1117"
+blue = "#79c0ff"
+green = "#7ee787"
+red = "#ff7b72"
+brown = "#2f5d8a"
+magenta = "#bb9af7"
+orange = "#ffa657"
+yellow = "#ffa657"
+lightgreen = "#7ee787"
+cyan = "#56d4dd"
+lightcyan = "#58a6ff"
+lightblue = "#a5d6ff"
+pink = "#2f5d8a"
+grey = "#6e7681"
+lightgrey = "#c9d1d9"

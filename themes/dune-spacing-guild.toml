@@ -1,0 +1,76 @@
+# Dune Spacing Guild for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0a0b0d"
+border = "#484e58"
+horizontal_rule = "#1d2025"
+scrollbar = "#212429"
+unread_indicator = "#4a90e2"
+highlight_indicator = "#ffaa40"
+
+[text]
+primary = "#e8ecf4"
+secondary = "#c8d0dc"
+tertiary = "#a8b8d0"
+success = "#6bc46d"
+error = "#e85855"
+warning = "#ffaa40"
+info = "#5ca7ff"
+debug = "#b794f6"
+trace = "#909aa8"
+
+[buffer]
+background = "#0a0b0d"
+background_text_input = "#1a1d24"
+background_title_bar = "#0a0b0d"
+border = "#1d2025"
+border_selected = "#223d5d"
+focus_border = "#4a90e2"
+focus_background = "#1a1d24"
+timestamp = "#68707c"
+action = "#4a90e2"
+topic = "#909aa8"
+highlight = "#573d1d"
+code = "#a8b8d0"
+nickname = "#6bb6ff"
+nickname_offline = "#68707c"
+url = "#4a90e2"
+selection = "#2e3238"
+
+[buffer.server_messages]
+default = "#909aa8"
+join = "#6bc46d"
+part = "#e85855"
+quit = "#e85855"
+
+[buttons.primary]
+background = "#0a0b0d"
+background_hover = "#24272e"
+background_selected = "#1a1d24"
+background_selected_hover = "#383d44"
+
+[buttons.secondary]
+background = "#1a1d24"
+background_hover = "#383d44"
+background_selected = "#2e3238"
+background_selected_hover = "#484e58"
+
+[formatting]
+white = "#e8ecf4"
+black = "#0a0b0d"
+blue = "#5ca7ff"
+green = "#6bc46d"
+red = "#e85855"
+brown = "#8899b4"
+magenta = "#b794f6"
+orange = "#ffaa40"
+yellow = "#ffaa40"
+lightgreen = "#4a90e2"
+cyan = "#68d4ff"
+lightcyan = "#a8b8d0"
+lightblue = "#6bb6ff"
+pink = "#8899b4"
+grey = "#68707c"
+lightgrey = "#c8d0dc"

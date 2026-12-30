@@ -1,0 +1,76 @@
+# Dune Water of Life for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0a0e14"
+border = "#3f4e66"
+horizontal_rule = "#1b222e"
+scrollbar = "#1e2633"
+unread_indicator = "#5eb3ff"
+highlight_indicator = "#feca57"
+
+[text]
+primary = "#e8f0ff"
+secondary = "#c8d8f0"
+tertiary = "#66e0ce"
+success = "#48dbfb"
+error = "#ff6b9d"
+warning = "#feca57"
+info = "#54a0ff"
+debug = "#c792ea"
+trace = "#8a9bb8"
+
+[buffer]
+background = "#0a0e14"
+background_text_input = "#181f2c"
+background_title_bar = "#0a0e14"
+border = "#1b222e"
+border_selected = "#2a4c6c"
+focus_border = "#5eb3ff"
+focus_background = "#181f2c"
+timestamp = "#5a6b88"
+action = "#87ceeb"
+topic = "#8a9bb8"
+highlight = "#574929"
+code = "#66e0ce"
+nickname = "#5eb3ff"
+nickname_offline = "#5a6b88"
+url = "#5eb3ff"
+selection = "#283345"
+
+[buffer.server_messages]
+default = "#8a9bb8"
+join = "#48dbfb"
+part = "#ff6b9d"
+quit = "#ff6b9d"
+
+[buttons.primary]
+background = "#0a0e14"
+background_hover = "#202938"
+background_selected = "#181f2c"
+background_selected_hover = "#303d52"
+
+[buttons.secondary]
+background = "#181f2c"
+background_hover = "#303d52"
+background_selected = "#283345"
+background_selected_hover = "#3f4e66"
+
+[formatting]
+white = "#e8f0ff"
+black = "#0a0e14"
+blue = "#54a0ff"
+green = "#48dbfb"
+red = "#ff6b9d"
+brown = "#7aa2e3"
+magenta = "#c792ea"
+orange = "#feca57"
+yellow = "#feca57"
+lightgreen = "#87ceeb"
+cyan = "#80deea"
+lightcyan = "#66e0ce"
+lightblue = "#5eb3ff"
+pink = "#7aa2e3"
+grey = "#5a6b88"
+lightgrey = "#c8d8f0"

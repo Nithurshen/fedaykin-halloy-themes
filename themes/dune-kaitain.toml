@@ -1,0 +1,76 @@
+# Dune Kaitain for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#00151a"
+border = "#1b3743"
+horizontal_rule = "#081e25"
+scrollbar = "#0d252c"
+unread_indicator = "#3f9aca"
+highlight_indicator = "#ccad31"
+
+[text]
+primary = "#a8bcc9"
+secondary = "#8299ac"
+tertiary = "#2da198"
+success = "#4a9a4a"
+error = "#cc5555"
+warning = "#ccad31"
+info = "#55a2c2"
+debug = "#d33682"
+trace = "#5a7585"
+
+[buffer]
+background = "#00151a"
+background_text_input = "#04181f"
+background_title_bar = "#00151a"
+border = "#081e25"
+border_selected = "#0a3348"
+focus_border = "#3f9aca"
+focus_background = "#04181f"
+timestamp = "#5a7585"
+action = "#869900"
+topic = "#5a7585"
+highlight = "#43421f"
+code = "#2da198"
+nickname = "#268bd2"
+nickname_offline = "#2b4753"
+url = "#3f9aca"
+selection = "#0e242c"
+
+[buffer.server_messages]
+default = "#5a7585"
+join = "#4a9a4a"
+part = "#cc5555"
+quit = "#cc5555"
+
+[buttons.primary]
+background = "#00151a"
+background_hover = "#081e26"
+background_selected = "#04181f"
+background_selected_hover = "#152b33"
+
+[buttons.secondary]
+background = "#04181f"
+background_hover = "#152b33"
+background_selected = "#0e242c"
+background_selected_hover = "#1b3743"
+
+[formatting]
+white = "#a8bcc9"
+black = "#00151a"
+blue = "#55a2c2"
+green = "#4a9a4a"
+red = "#cc5555"
+brown = "#a15da1"
+magenta = "#d33682"
+orange = "#ccad31"
+yellow = "#ccad31"
+lightgreen = "#869900"
+cyan = "#2aa198"
+lightcyan = "#2da198"
+lightblue = "#268bd2"
+pink = "#a15da1"
+grey = "#2b4753"
+lightgrey = "#8299ac"

@@ -1,0 +1,76 @@
+# Dune Mentat for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#fafafa"
+border = "#c0c0c0"
+horizontal_rule = "#e8e8e8"
+scrollbar = "#e4e4e4"
+unread_indicator = "#0550ae"
+highlight_indicator = "#9a6700"
+
+[text]
+primary = "#1a1a1a"
+secondary = "#404040"
+tertiary = "#116329"
+success = "#1a7f37"
+error = "#a40e26"
+warning = "#9a6700"
+info = "#0969da"
+debug = "#8250df"
+trace = "#606060"
+
+[buffer]
+background = "#fafafa"
+background_text_input = "#eeeeee"
+background_title_bar = "#fafafa"
+border = "#e8e8e8"
+border_selected = "#9ebadd"
+focus_border = "#0550ae"
+focus_background = "#eeeeee"
+timestamp = "#909090"
+action = "#0969da"
+topic = "#606060"
+highlight = "#dcccac"
+code = "#116329"
+nickname = "#0550ae"
+nickname_offline = "#909090"
+url = "#0550ae"
+selection = "#dedede"
+
+[buffer.server_messages]
+default = "#606060"
+join = "#1a7f37"
+part = "#a40e26"
+quit = "#a40e26"
+
+[buttons.primary]
+background = "#fafafa"
+background_hover = "#e8e8e8"
+background_selected = "#eeeeee"
+background_selected_hover = "#d4d4d4"
+
+[buttons.secondary]
+background = "#eeeeee"
+background_hover = "#d4d4d4"
+background_selected = "#dedede"
+background_selected_hover = "#c0c0c0"
+
+[formatting]
+white = "#fafafa"
+black = "#1a1a1a"
+blue = "#0969da"
+green = "#1a7f37"
+red = "#a40e26"
+brown = "#6639ba"
+magenta = "#8250df"
+orange = "#9a6700"
+yellow = "#9a6700"
+lightgreen = "#0969da"
+cyan = "#0598d3"
+lightcyan = "#116329"
+lightblue = "#0550ae"
+pink = "#6639ba"
+grey = "#909090"
+lightgrey = "#404040"

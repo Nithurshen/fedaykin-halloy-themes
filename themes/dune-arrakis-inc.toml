@@ -1,0 +1,76 @@
+# Dune Arrakis Incandescent for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#151313"
+border = "#343331"
+horizontal_rule = "#1f1d1c"
+scrollbar = "#2e2c2b"
+unread_indicator = "#5a96bc"
+highlight_indicator = "#e8b04b"
+
+[text]
+primary = "#cecdc3"
+secondary = "#b7b5ac"
+tertiary = "#de956a"
+success = "#7fb069"
+error = "#c15849"
+warning = "#e8b04b"
+info = "#5a96bc"
+debug = "#c17b8d"
+trace = "#878580"
+
+[buffer]
+background = "#151313"
+background_text_input = "#282726"
+background_title_bar = "#151313"
+border = "#1f1d1c"
+border_selected = "#2e2c2b"
+focus_border = "#5a96bc"
+focus_background = "#282726"
+timestamp = "#878580"
+action = "#7fb069"
+topic = "#878580"
+highlight = "#443714"
+code = "#de956a"
+nickname = "#5a96bc"
+nickname_offline = "#878580"
+url = "#5a96bc"
+selection = "#403e3c"
+
+[buffer.server_messages]
+default = "#878580"
+join = "#7fb069"
+part = "#c15849"
+quit = "#c15849"
+
+[buttons.primary]
+background = "#151313"
+background_hover = "#343331"
+background_selected = "#282726"
+background_selected_hover = "#575653"
+
+[buttons.secondary]
+background = "#282726"
+background_hover = "#575653"
+background_selected = "#403e3c"
+background_selected_hover = "#343331"
+
+[formatting]
+white = "#cecdc3"
+black = "#151313"
+blue = "#5a96bc"
+green = "#7fb069"
+red = "#c15849"
+brown = "#e0a98e"
+magenta = "#c17b8d"
+orange = "#e8b04b"
+yellow = "#e8b04b"
+lightgreen = "#7fb069"
+cyan = "#6b8fa3"
+lightcyan = "#de956a"
+lightblue = "#5a96bc"
+pink = "#e0a98e"
+grey = "#878580"
+lightgrey = "#b7b5ac"

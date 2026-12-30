@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" role="img" font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13.5">
+<title>Dune Harkonnen preview</title>
+<rect x="0.5" y="0.5" width="799" height="379" rx="8" fill="#090a0c" stroke="#46474f"/>
+<text x="20" y="34" xml:space="preserve"><tspan fill="#d4d7de">libera</tspan></text>
+<rect x="10" y="48" width="150" height="24" rx="4" fill="#212229" stroke="none"/>
+<text x="34" y="65" xml:space="preserve"><tspan fill="#d4d7de">#arrakis</tspan></text>
+<text x="34" y="93" xml:space="preserve"><tspan fill="#b8bcc8">#caladan</tspan></text>
+<circle cx="22" cy="88" r="3.5" fill="#6b8ebd"/>
+<text x="34" y="121" xml:space="preserve"><tspan fill="#b8bcc8">#sietch-tabr</tspan></text>
+<circle cx="22" cy="116" r="3.5" fill="#c4c7a0"/>
+<text x="34" y="149" xml:space="preserve"><tspan fill="#b8bcc8">#spice-trade</tspan></text>
+<rect x="170.5" y="10.5" width="619" height="359" rx="4" fill="#090a0c" stroke="#1b232d"/>
+<text x="184" y="32" xml:space="preserve"><tspan fill="#d4d7de">#arrakis</tspan><tspan fill="#70747f">  The spice must flow</tspan></text>
+<rect x="171" y="44" width="618" height="1" rx="0" fill="#28292e" stroke="none"/>
+<text x="184" y="72" xml:space="preserve"><tspan fill="#565760">19:40 </tspan><tspan fill="#8fb5a3">→ chani has joined the channel</tspan></text>
+<text x="184" y="98" xml:space="preserve"><tspan fill="#565760">19:41 </tspan><tspan fill="#7dace4">stilgar </tspan><tspan fill="#d4d7de">Wormsign, south of the ridge.</tspan></text>
+<text x="184" y="124" xml:space="preserve"><tspan fill="#565760">19:42 </tspan><tspan fill="#7dace4">chani </tspan><tspan fill="#d4d7de">Maps are at </tspan><tspan fill="#6b8ebd">https://example.com/sietch</tspan></text>
+<rect x="172" y="132" width="616" height="26" rx="0" fill="#3f4139" stroke="none"/>
+<text x="184" y="150" xml:space="preserve"><tspan fill="#565760">19:43 </tspan><tspan fill="#7dace4">gurney </tspan><tspan fill="#d4d7de">muaddib: is the crew ready?</tspan></text>
+<text x="184" y="176" xml:space="preserve"><tspan fill="#565760">19:44 </tspan><tspan fill="#73bd96">• muaddib plants a thumper</tspan></text>
+<text x="184" y="202" xml:space="preserve"><tspan fill="#565760">19:45 </tspan><tspan fill="#7dace4">chani </tspan><tspan fill="#d4d7de">Run </tspan><tspan fill="#8bbbb0">harvest --now</tspan><tspan fill="#d4d7de"> before the storm.</tspan></text>
+<rect x="292" y="212" width="246" height="22" rx="0" fill="#2f3038" stroke="none"/>
+<text x="184" y="228" xml:space="preserve"><tspan fill="#565760">19:46 </tspan><tspan fill="#7dace4">stilgar </tspan><tspan fill="#d4d7de">Selected text looks like this.</tspan></text>
+<text x="184" y="254" xml:space="preserve"><tspan fill="#565760">19:47 </tspan><tspan fill="#c77374">← gurney has quit</tspan></text>
+<text x="184" y="296" xml:space="preserve"><tspan fill="#8fb5a3">success  </tspan><tspan fill="#8fa9d0">info  </tspan><tspan fill="#c4c7a0">warning  </tspan><tspan fill="#c77374">error  </tspan><tspan fill="#9f93a8">debug  </tspan><tspan fill="#70747f">trace  </tspan></text>
+<rect x="180" y="324" width="600" height="34" rx="4" fill="#212229" stroke="#28292e"/>
+<text x="192" y="346" xml:space="preserve"><tspan fill="#b8bcc8">Send message...</tspan></text>
+</svg>

@@ -1,0 +1,76 @@
+# Dune Fremen Sietch for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#faf8f3"
+border = "#b8a890"
+horizontal_rule = "#e5dfd4"
+scrollbar = "#e1dace"
+unread_indicator = "#1e6b8c"
+highlight_indicator = "#b45309"
+
+[text]
+primary = "#2c2416"
+secondary = "#4a3f2e"
+tertiary = "#4a7c59"
+success = "#4a7c59"
+error = "#c2410c"
+warning = "#b45309"
+info = "#2a7f9e"
+debug = "#8b4a8c"
+trace = "#6b5d48"
+
+[buffer]
+background = "#faf8f3"
+background_text_input = "#efe9dd"
+background_title_bar = "#faf8f3"
+border = "#e5dfd4"
+border_selected = "#a7c3cc"
+focus_border = "#1e6b8c"
+focus_background = "#efe9dd"
+timestamp = "#8b7355"
+action = "#2a7f9e"
+topic = "#6b5d48"
+highlight = "#e4c4aa"
+code = "#4a7c59"
+nickname = "#1e6b8c"
+nickname_offline = "#8b7355"
+url = "#1e6b8c"
+selection = "#ded4c0"
+
+[buffer.server_messages]
+default = "#6b5d48"
+join = "#4a7c59"
+part = "#c2410c"
+quit = "#c2410c"
+
+[buttons.primary]
+background = "#faf8f3"
+background_hover = "#e8e0d0"
+background_selected = "#efe9dd"
+background_selected_hover = "#d4c8b0"
+
+[buttons.secondary]
+background = "#efe9dd"
+background_hover = "#d4c8b0"
+background_selected = "#ded4c0"
+background_selected_hover = "#b8a890"
+
+[formatting]
+white = "#faf8f3"
+black = "#2c2416"
+blue = "#2a7f9e"
+green = "#4a7c59"
+red = "#c2410c"
+brown = "#6b4226"
+magenta = "#8b4a8c"
+orange = "#b45309"
+yellow = "#b45309"
+lightgreen = "#2a7f9e"
+cyan = "#3c9fbc"
+lightcyan = "#4a7c59"
+lightblue = "#1e6b8c"
+pink = "#6b4226"
+grey = "#8b7355"
+lightgrey = "#4a3f2e"

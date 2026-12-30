@@ -1,0 +1,76 @@
+# Dune Harkonnen for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#090a0c"
+border = "#46474f"
+horizontal_rule = "#28292e"
+scrollbar = "#18191d"
+unread_indicator = "#6b8ebd"
+highlight_indicator = "#c4c7a0"
+
+[text]
+primary = "#d4d7de"
+secondary = "#b8bcc8"
+tertiary = "#8bbbb0"
+success = "#8fb5a3"
+error = "#c77374"
+warning = "#c4c7a0"
+info = "#8fa9d0"
+debug = "#9f93a8"
+trace = "#70747f"
+
+[buffer]
+background = "#090a0c"
+background_text_input = "#212229"
+background_title_bar = "#090a0c"
+border = "#28292e"
+border_selected = "#1b232d"
+focus_border = "#6b8ebd"
+focus_background = "#212229"
+timestamp = "#565760"
+action = "#73bd96"
+topic = "#70747f"
+highlight = "#3f4139"
+code = "#8bbbb0"
+nickname = "#7dace4"
+nickname_offline = "#565760"
+url = "#6b8ebd"
+selection = "#2f3038"
+
+[buffer.server_messages]
+default = "#70747f"
+join = "#8fb5a3"
+part = "#c77374"
+quit = "#c77374"
+
+[buttons.primary]
+background = "#090a0c"
+background_hover = "#282931"
+background_selected = "#212229"
+background_selected_hover = "#363740"
+
+[buttons.secondary]
+background = "#212229"
+background_hover = "#363740"
+background_selected = "#2f3038"
+background_selected_hover = "#46474f"
+
+[formatting]
+white = "#d4d7de"
+black = "#090a0c"
+blue = "#8fa9d0"
+green = "#8fb5a3"
+red = "#c77374"
+brown = "#86a6cf"
+magenta = "#9f93a8"
+orange = "#c4c7a0"
+yellow = "#c4c7a0"
+lightgreen = "#73bd96"
+cyan = "#8fb0a8"
+lightcyan = "#8bbbb0"
+lightblue = "#7dace4"
+pink = "#86a6cf"
+grey = "#565760"
+lightgrey = "#b8bcc8"

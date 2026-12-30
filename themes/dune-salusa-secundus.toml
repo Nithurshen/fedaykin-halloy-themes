@@ -1,0 +1,76 @@
+# Dune Salusa Secundus for Halloy
+# Adapted from https://github.com/btriapitsyn/fedaykin-themes
+# MIT License, Copyright (c) 2024 Fedaykin Dune Theme. See LICENSE.
+
+[general]
+background = "#0f0d0d"
+border = "#524848"
+horizontal_rule = "#242020"
+scrollbar = "#282323"
+unread_indicator = "#ff6b6b"
+highlight_indicator = "#ffa500"
+
+[text]
+primary = "#e8d6d6"
+secondary = "#d4c0c0"
+tertiary = "#cc6666"
+success = "#c78860"
+error = "#ff3838"
+warning = "#ffa500"
+info = "#ff8c42"
+debug = "#ff79c6"
+trace = "#9e8585"
+
+[buffer]
+background = "#0f0d0d"
+background_text_input = "#241f1f"
+background_title_bar = "#0f0d0d"
+border = "#242020"
+border_selected = "#693030"
+focus_border = "#ff6b6b"
+focus_background = "#241f1f"
+timestamp = "#726565"
+action = "#ff9d5c"
+topic = "#9e8585"
+highlight = "#5a3d09"
+code = "#cc6666"
+nickname = "#ff7979"
+nickname_offline = "#726565"
+url = "#ff6b6b"
+selection = "#383131"
+
+[buffer.server_messages]
+default = "#9e8585"
+join = "#c78860"
+part = "#ff3838"
+quit = "#ff3838"
+
+[buttons.primary]
+background = "#0f0d0d"
+background_hover = "#2e2828"
+background_selected = "#241f1f"
+background_selected_hover = "#423a3a"
+
+[buttons.secondary]
+background = "#241f1f"
+background_hover = "#423a3a"
+background_selected = "#383131"
+background_selected_hover = "#524848"
+
+[formatting]
+white = "#e8d6d6"
+black = "#0f0d0d"
+blue = "#ff8c42"
+green = "#c78860"
+red = "#ff3838"
+brown = "#8b4a4a"
+magenta = "#ff79c6"
+orange = "#ffa500"
+yellow = "#ffa500"
+lightgreen = "#ff9d5c"
+cyan = "#ffb86c"
+lightcyan = "#cc6666"
+lightblue = "#ff7979"
+pink = "#8b4a4a"
+grey = "#726565"
+lightgrey = "#d4c0c0"
